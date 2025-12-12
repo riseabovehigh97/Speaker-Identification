@@ -1,0 +1,12 @@
+--------- This file include samples you collected to train your models ---------
+
+Ali-sample0.wav
+Ali-sample1.wav
+Ali-sample2.wav
+Ali-sample3.wav
+Ali-sample4.wav
+Kazmi Bhai -sample0.wav
+Kazmi Bhai -sample1.wav
+Kazmi Bhai -sample2.wav
+Kazmi Bhai -sample3.wav
+Kazmi Bhai -sample4.wav
